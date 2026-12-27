@@ -1,5 +1,5 @@
-// The Tukee mark. This file is the only place that holds its geometry.
-// After a change run `npm run build` and commit the regenerated files.
+// The Tukee mark. Source: https://github.com/tukee-dev/brand (src/brand.mjs).
+// Change it there and run `npm run build`. Copies in other projects come from `npm run sync`.
 
 export const INK = "#14131a";
 export const GREEN = "#13b184";
