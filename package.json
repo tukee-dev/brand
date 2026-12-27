@@ -1,0 +1,13 @@
+{
+  "name": "@tukee/brand",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Tukee logo, colours, fonts and site signature",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "sync": "node scripts/sync-site.mjs"
+  },
+  "devDependencies": { "sharp": "^0.34.0" }
+}
