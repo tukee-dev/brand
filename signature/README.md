@@ -12,9 +12,12 @@ Open [`demo.html`](demo.html) locally to see it on different footers and to try 
 
 | Form | File | When |
 | --- | --- | --- |
-| Label and logo | [`full.html`](full.html) | Default |
-| Logo only | [`logo-only.html`](logo-only.html) | Narrow footers |
-| Text only | [`text-only.html`](text-only.html) | Text-only footers. Works without the CSS |
+| Label and logo | [`by-tukee.html`](by-tukee.html) | Default |
+| Logo only | [`by-tukee-logo.html`](by-tukee-logo.html) | Narrow footers |
+| Text only | [`by-tukee-text.html`](by-tukee-text.html) | Text-only footers. Works without the CSS |
+
+Keep the name `by-tukee` in the site's code, for example `by-tukee.blade.php` or `ByTukee.astro`. One
+search then finds the markup, the styles and the CSS classes.
 
 ## Match the site
 
@@ -35,6 +38,7 @@ Use `--by-tukee-accent: currentColor` for one colour, for example on a bright ba
 | English | Built by |
 | Czech | Vytvořilo studio |
 | Russian | Сделано в |
+| German | Entwickelt von |
 | Dutch | Gebouwd door |
 
 In the logo-only and text-only forms, translate the whole phrase, including the hidden text.

@@ -33,13 +33,13 @@ const short = link(`${line}<span class="by-tukee-name">Built by Tukee</span>`);
 const text = link("<span>Built by Tukee</span>");
 const css = (await readFile("signature/by-tukee.css", "utf8")).trim();
 
-await writeFile("signature/full.html", full() + "\n");
-await writeFile("signature/logo-only.html", short + "\n");
-await writeFile("signature/text-only.html", text + "\n");
+await writeFile("signature/by-tukee.html", full() + "\n");
+await writeFile("signature/by-tukee-logo.html", short + "\n");
+await writeFile("signature/by-tukee-text.html", text + "\n");
 
 const footer = (title, style, name, nav, sig) =>
   `<h2>${title}</h2><footer style="${style}"><div><b>${name}</b><br>© 2026</div><div>${nav}</div>${sig}</footer>`;
-const labels = ["Built by", "Vytvořilo studio", "Сделано в", "Gebouwd door"];
+const labels = ["Built by", "Vytvořilo studio", "Сделано в", "Entwickelt von", "Gebouwd door"];
 await writeFile("signature/demo.html", `<!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
 <title>Tukee site signature</title>
